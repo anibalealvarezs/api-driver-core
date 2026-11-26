@@ -64,7 +64,9 @@
                 'reducer_strategies' => self::normalizeReducerStrategies($profile['reducer_strategies'] ?? $profile['reducerStrategies'] ?? []),
                 // Optional driver-owned policy, enforced before optimized or legacy execution.
                 'query_contract'     => is_array($profile['query_contract'] ?? null) ? $profile['query_contract'] : [],
-            ];
+            ] + (is_array($profile['metric_definitions'] ?? null)
+                ? ['metric_definitions' => $profile['metric_definitions']]
+                : []);
         }
 
         private static function normalizeMetricNature(mixed $value): string
