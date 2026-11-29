@@ -18,6 +18,10 @@ final class CanonicalMetricDefinitionRegistry
             'label' => 'Clicks',
             'category' => 'base',
         ],
+        'inline_link_clicks' => [
+            'label' => 'Link Clicks',
+            'category' => 'base',
+        ],
         'impressions' => [
             'label' => 'Impressions',
             'category' => 'base',
@@ -34,6 +38,10 @@ final class CanonicalMetricDefinitionRegistry
         ],
         'ctr' => [
             'label' => 'Click-through Rate',
+            'category' => 'ratio',
+        ],
+        'inline_link_click_ctr' => [
+            'label' => 'Link Click-through Rate',
             'category' => 'ratio',
         ],
         'cpc' => [
