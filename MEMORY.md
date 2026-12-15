@@ -21,5 +21,6 @@
 - **Identity Resolution**: Standardized the `getPlatformEntityIdField()` contract across all drivers to facilitate agnostic identity extraction from channel data.
 - **v1.17.0 Contracts**: Added `Interfaces\PreAggregationProviderInterface` for contract-driven 1-day event metric rollups, and `Interfaces\MultiAccountAuthProviderInterface` for managing multi-account credential structures agnostically across drivers.
 - **Email & Messaging Canonical Metrics**: Added canonical metrics `sends`, `opens`, `bounces`, `unsubscribes`, and `orders`, along with aliases (`emails_sent`, `opens_total`, `bounces_total`, `orders_count`) to `CanonicalMetricDefinitionRegistry`.
+- **Track 2 Phase 2.1 — Core Funnel Contracts**: Added channel-agnostic cross-channel funneling contracts: `Enums\FunnelObjective`, `Enums\FunnelStage`, `Enums\FunnelRole` (including `product_analytics` and `payment_processor`), `Enums\CanonicalCampaignObjective`, `Interfaces\FunnelCapabilityProviderInterface` (static capability provider supporting multi-role drivers, baseline stage signals, objective splitting, and identity bridge metadata), and `Classes\FunnelTruthPriorityRegistry` (role-based BOFU Source-of-Truth precedence per `FunnelObjective`), with unit tests in `tests/Unit/Enums/FunnelEnumsTest.php` and `tests/Unit/Classes/FunnelTruthPriorityRegistryTest.php`.
 
 
